@@ -37,9 +37,9 @@ concurrency:
   cancel-in-progress: false
 jobs:
   promote:
-    uses: RomainNicault/transit-promote/.github/workflows/promote.yml@<commit sha>
+    uses: talaria-labs/transit-promote/.github/workflows/promote.yml@<commit sha>
     with:
-      transit_repo: RomainNicault/<project>-transit
+      transit_repo: talaria-labs/<project>-transit
       app_client_id: ${{ vars.PROMOTE_APP_CLIENT_ID }}
     secrets:
       PROMOTE_APP_KEY: ${{ secrets.PROMOTE_APP_KEY }}

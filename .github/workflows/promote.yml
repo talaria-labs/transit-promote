@@ -81,7 +81,7 @@ jobs:
           set -euo pipefail
           dir="$RUNNER_TEMP/transit-promote"
           git init -q "$dir"
-          git -C "$dir" fetch -q --depth 1 https://github.com/RomainNicault/transit-promote.git "$SHA"
+          git -C "$dir" fetch -q --depth 1 https://github.com/talaria-labs/transit-promote.git "$SHA"
           git -C "$dir" checkout -q FETCH_HEAD
           echo "TP=$dir/scripts" >> "$GITHUB_ENV"
 
